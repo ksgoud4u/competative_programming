@@ -1,0 +1,23 @@
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+public class Main
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		Scanner input = new Scanner(System.in);
+		int t = input.nextInt();
+		while(t-->0){
+		    int n = input.nextInt();
+		    if(n%3==0){
+		        System.out.println("Second");
+		    }
+		    else{
+		        System.out.println("First");
+		    }
+		    
+		}
+        
+	}
+}
